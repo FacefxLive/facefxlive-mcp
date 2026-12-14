@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.facefxlive/facefxlive-mcp",
+  "description": "Control FacefxLive real-time 60 FPS 3D face filters, animated 3D headgear, timed stream reactions, and virtual camera locally on Windows.",
+  "status": "active",
+  "version": "1.0.0",
+  "websiteUrl": "https://facefxlive.com",
+  "repository": {
+    "url": "https://github.com/facefxlive/facefxlive-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "facefxlive-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FACEFXLIVE_API_URL",
+          "description": "Local FacefxLive control API base URL (default: http://127.0.0.1:41235)",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "FACEFXLIVE_API_KEY",
+          "description": "Optional local API key if FFX_LOCAL_API_KEY is configured in FacefxLive",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

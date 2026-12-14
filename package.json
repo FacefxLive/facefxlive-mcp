@@ -1,0 +1,36 @@
+{
+  "name": "facefxlive-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for controlling FacefxLive real-time 60 FPS 3D face filters, animated 3D headgear, timed stream effects, and virtual camera from AI assistants.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://facefxlive.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/facefxlive/facefxlive-mcp"
+  },
+  "bin": {
+    "facefxlive-mcp": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "facefxlive",
+    "3d-face-filters",
+    "virtual-camera",
+    "obs",
+    "twitch",
+    "tiktok-live",
+    "streaming"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
