@@ -1,5 +1,7 @@
 # FacefxLive MCP Server (`facefxlive-mcp`)
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/facefxlive-facefxlive-mcp-7sk6xn?v=f2a4de232ba1f087f24d4a1c5dedaae7)](https://m8ven.ai/mcp/facefxlive-facefxlive-mcp-7sk6xn?s=readme)
+
 Control **FacefxLive** real-time 60 FPS 3D face filters, animated 3D headgear, timed stream alerts, and Virtual Camera directly from **Claude Desktop, Cursor, Windsurf, or any MCP-compatible AI agent**.
 
 - **100% Local & Private**: Communicates strictly over localhost (`http://127.0.0.1:41235`). Zero camera frames ever leave your PC.
